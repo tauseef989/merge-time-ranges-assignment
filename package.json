@@ -1,0 +1,11 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "Merges overlapping or near-continuous time ranges based on threshold",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "tauseef",
+  "license": "MIT"
+}
